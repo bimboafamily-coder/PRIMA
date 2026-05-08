@@ -125,10 +125,6 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.28 }}
           >
-            <p className="mb-4 text-start text-sm leading-relaxed text-slate-600 md:text-base">
-              {localeConfig.hero.sliderHint}
-            </p>
-
             <div
               ref={containerRef}
               className="relative aspect-[16/10] w-full max-w-full cursor-ew-resize select-none overflow-hidden rounded-3xl ring-1 ring-slate-900/10 shadow-[0_40px_100px_-48px_rgba(15,23,42,0.35)] touch-pan-x min-h-[min(56vw,420px)] sm:min-h-[min(72vw,520px)] md:aspect-[16/9] md:min-h-0 lg:aspect-[2/1] lg:min-h-[min(72vw,620px)]"
