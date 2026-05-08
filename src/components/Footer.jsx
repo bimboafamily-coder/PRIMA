@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router";
 import { siteConfig } from "../config/site";
 import { localeConfig } from "../config/locale";
 import { Instagram, Facebook, Twitter, MapPin, Phone, Mail } from "lucide-react";
@@ -5,6 +6,7 @@ import { Instagram, Facebook, Twitter, MapPin, Phone, Mail } from "lucide-react"
 export default function Footer() {
   const { brand } = siteConfig;
   const footerLinks = localeConfig.navLinks;
+  const navigate = useNavigate();
 
   const scrollTo = (href) => {
     const el = document.querySelector(href);
@@ -94,10 +96,17 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 pt-8 border-t border-white/10 text-center">
+        <div className="mt-12 pt-8 border-t border-white/10 flex items-center justify-between">
           <p className="text-white/30 text-xs">
             {localeConfig.footer.copyright}
           </p>
+          <button
+            type="button"
+            onClick={() => navigate("/admin")}
+            className="text-white/20 text-xs transition-colors hover:text-white/50"
+          >
+            Admin
+          </button>
         </div>
       </div>
     </footer>

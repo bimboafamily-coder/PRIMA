@@ -107,13 +107,12 @@ export default function Hero() {
               </button>
             </div>
 
-            <div className="mt-10 flex w-full flex-wrap justify-end gap-x-5 gap-y-2">
+            <div className="mt-10 grid w-full grid-cols-3 divide-x divide-slate-200">
               {stats.map((s, i) => (
-                <span key={i} className="inline-flex items-center gap-1.5 text-sm text-slate-600">
-                  <span className="font-bold text-slate-900">{s.value}</span>
-                  {s.label}
-                  {i < stats.length - 1 && <span className="text-slate-300 ml-3">·</span>}
-                </span>
+                <div key={i} className="flex flex-col items-center px-2">
+                  <span className="text-xl font-extrabold text-slate-900 md:text-2xl">{s.value}</span>
+                  <span className="mt-0.5 text-xs text-slate-500">{s.label}</span>
+                </div>
               ))}
             </div>
           </motion.div>
