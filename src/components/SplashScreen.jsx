@@ -24,7 +24,7 @@ export default function SplashScreen({ onComplete }) {
       sessionStorage.setItem("splashShown", "true");
       document.body.style.overflow = "";
       onComplete();
-    }, 2500);
+    }, 2000);
 
     return () => {
       clearTimeout(timer);
