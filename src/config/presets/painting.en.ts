@@ -42,17 +42,17 @@ export const paintingPresetEn: NichePreset = {
         "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800",
       gallery: [
         {
-          before: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/15023592/pexels-photo-15023592.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800",
           caption: "Front facade",
         },
         {
-          before: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/7635144/pexels-photo-7635144.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=800",
           caption: "Side elevation",
         },
         {
-          before: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/804392/pexels-photo-804392.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=800",
           caption: "Rear and deck",
         },
@@ -76,12 +76,12 @@ export const paintingPresetEn: NichePreset = {
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800",
       gallery: [
         {
-          before: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/804392/pexels-photo-804392.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800",
           caption: "Living room",
         },
         {
-          before: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/3562689/pexels-photo-3562689.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&q=80&w=800",
           caption: "Master bedroom",
         },
@@ -105,17 +105,17 @@ export const paintingPresetEn: NichePreset = {
         "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800",
       gallery: [
         {
-          before: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/7635144/pexels-photo-7635144.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800",
           caption: "Street view",
         },
         {
-          before: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/15023592/pexels-photo-15023592.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&q=80&w=800",
           caption: "Entrance detail",
         },
         {
-          before: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/804392/pexels-photo-804392.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&q=80&w=800",
           caption: "Rear and pool area",
         },
@@ -139,12 +139,12 @@ export const paintingPresetEn: NichePreset = {
         "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800",
       gallery: [
         {
-          before: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/15023592/pexels-photo-15023592.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800",
           caption: "Front elevation",
         },
         {
-          before: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/7635144/pexels-photo-7635144.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800",
           caption: "Deck and outdoor area",
         },
@@ -168,12 +168,12 @@ export const paintingPresetEn: NichePreset = {
         "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=800",
       gallery: [
         {
-          before: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/3562689/pexels-photo-3562689.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=800",
           caption: "Open plan living",
         },
         {
-          before: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800",
+          before: "https://images.pexels.com/photos/804392/pexels-photo-804392.jpeg?auto=compress&cs=tinysrgb&w=800",
           after: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800",
           caption: "Kitchen and dining",
         },

@@ -4,8 +4,10 @@ import { GripVertical, MessageCircle } from "lucide-react";
 import { siteConfig } from "../config/site";
 import { localeConfig } from "../config/locale";
 
-const HERO_IMAGE =
-  "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=85&w=1600";
+const BEFORE_IMAGE =
+  "https://images.pexels.com/photos/804392/pexels-photo-804392.jpeg?auto=compress&cs=tinysrgb&w=1600";
+const AFTER_IMAGE =
+  "https://images.pexels.com/photos/7031616/pexels-photo-7031616.jpeg?auto=compress&cs=tinysrgb&w=1600";
 
 export default function Hero() {
   const { brand, stats } = siteConfig;
@@ -142,26 +144,25 @@ export default function Hero() {
                 draggingRef.current = false;
               }}
             >
-              {/* After (background layer, vibrant original) */}
+              {/* After (background layer, freshly painted result) */}
               <img
-                src={HERO_IMAGE}
+                src={AFTER_IMAGE}
                 alt={localeConfig.hero.afterAlt}
-                className="absolute inset-0 w-full h-full object-cover scale-[1.02]"
+                className="absolute inset-0 w-full h-full object-cover"
                 draggable={false}
               />
 
-              {/* Before (clipped layer, desaturated + aged via CSS filter) */}
+              {/* Before (clipped layer, damaged walls needing paint) */}
               <div
                 className="absolute inset-y-0 left-0 overflow-hidden"
                 style={{ width: `${safeSliderPos}%` }}
               >
                 <img
-                  src={HERO_IMAGE}
+                  src={BEFORE_IMAGE}
                   alt={localeConfig.hero.beforeAlt}
                   className="absolute inset-0 h-full object-cover max-w-none"
                   style={{
                     width: `${(100 / safeSliderPos) * 100}%`,
-                    filter: "saturate(0.2) brightness(0.78) sepia(0.25) contrast(0.92)",
                   }}
                   draggable={false}
                 />

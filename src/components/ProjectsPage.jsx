@@ -24,9 +24,6 @@ function BeforeAfterPair({ pair, index }) {
             src={pair.before}
             alt={`Before${pair.caption ? `: ${pair.caption}` : ""}`}
             className="aspect-[4/3] w-full object-cover"
-            style={{
-              filter: "saturate(0.2) brightness(0.78) sepia(0.25) contrast(0.92)",
-            }}
             loading="lazy"
           />
           <span className="absolute bottom-2 left-2 rounded-full bg-slate-900/70 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
