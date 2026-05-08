@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Marketing / hero — deep blue-slate, not flat black */
+    --brand-bg-deep: 222 47% 8%;
+    --brand-bg-mid: 222 38% 14%;
+    --brand-accent: 14 72% 58%;
+    --brand-accent-bright: 24 95% 62%;
+    --brand-glow: 24 90% 55%;
+
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 14 68% 63%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 220 14% 96%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 14 68% 63%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    background-color: #ffffff;
+    color: #0f172a;
+    overflow-x: clip;
+    /* dirección: usa el `dir` del <html> (main.tsx / locale) */
+  }
+
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: hsl(var(--brand-accent));
+    color: white;
+  }
+}
+
+@layer components {
+  /* Inicio / splash: claro, sin bloque negro */
+  .hero-backdrop {
+    background:
+      radial-gradient(1100px 680px at 14% 6%, hsl(var(--brand-glow) / 0.16), transparent 58%),
+      radial-gradient(780px 460px at 88% 16%, hsl(var(--brand-accent) / 0.07), transparent 52%),
+      linear-gradient(
+        185deg,
+        hsl(210 45% 99%) 0%,
+        hsl(35 42% 98%) 44%,
+        hsl(210 30% 96%) 100%
+      );
+  }
+
+  /* Footer: superficie oscura elegante (texto claro) */
+  .footer-surface {
+    background:
+      radial-gradient(1200px 600px at 18% 12%, hsl(var(--brand-glow) / 0.22), transparent 55%),
+      radial-gradient(900px 500px at 82% 22%, hsl(var(--brand-accent-bright) / 0.12), transparent 50%),
+      linear-gradient(165deg, hsl(var(--brand-bg-deep)) 0%, hsl(var(--brand-bg-mid)) 48%, hsl(var(--brand-bg-deep)) 100%);
+  }
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f9fafb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Ocultar scrollbar en carruseles horizontales */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
