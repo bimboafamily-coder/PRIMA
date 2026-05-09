@@ -148,18 +148,8 @@ export function ProtectedRoute({ children, onExit }: Props) {
 
   if (loading) return <AuthLoading />;
   if (!auth) {
-    return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-slate-50 px-6">
-        <AlertCircle className="mb-4 text-red-500" size={48} />
-        <h2 className="mb-2 text-xl font-bold text-slate-900">Firebase Not Configured</h2>
-        <p className="mb-6 text-sm text-slate-500">
-          Replace <code className="rounded bg-slate-100 px-2 py-0.5">firebase-applet-config.json</code> with your Firebase config.
-        </p>
-        <button onClick={onExit} className="text-xs font-bold uppercase tracking-widest text-orange-500 hover:text-orange-700">
-          Return to site
-        </button>
-      </div>
-    );
+    // Demo mode: show admin panel without authentication
+    return <>{children}</>;
   }
   if (!user) return <AdminLoginPanel onExit={onExit} />;
   if (!isAdminUser(user)) return <UnauthorizedAdmin email={user.email} onSignOut={handleSignOut} />;

@@ -27,7 +27,11 @@ const PRESETS: Record<BusinessNiche, Record<UiLanguage, NichePreset>> = {
 
 export const siteConfig: SiteConfig = {
   ...PRESETS[ACTIVE_NICHE][env.uiLanguage],
-  adminEmail: env.adminEmail || "admin@brushcraftpainting.com.au",
+  adminEmail: env.adminEmail || "jarzac84@gmail.com",
+  adminEmails: [
+    "jarzac84@gmail.com",
+    "ligilubor@gmail.com",
+  ],
   integrations: {
     leadWebhookUrl: env.leadWebhookUrl,
     analyticsId: env.analyticsId,
