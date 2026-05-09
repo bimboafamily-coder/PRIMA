@@ -39,15 +39,15 @@ export default function SplashScreen({ onComplete }) {
           className="fixed inset-0 z-[9999] flex flex-col items-center justify-center hero-backdrop"
           initial={{ y: 0 }}
           exit={{ y: "-100vh" }}
-          transition={{ duration: 1.2, ease: [0.65, 0, 0.35, 1] }}
+          transition={{ duration: 0.8, ease: [0.65, 0, 0.35, 1] }}
         >
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(251,146,60,0.1),transparent_55%)]" />
           {/* Nombre de marca */}
           <motion.h1
             className="text-center text-4xl font-extrabold tracking-tight text-slate-900 md:text-6xl lg:text-7xl"
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
           >
             {brand.name}
           </motion.h1>
@@ -57,7 +57,7 @@ export default function SplashScreen({ onComplete }) {
             className="mt-4 text-sm font-medium tracking-wide text-slate-600 md:text-base"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
+            transition={{ duration: 0.5, delay: 0.4 }}
           >
             {brand.tagline}
           </motion.p>
@@ -67,7 +67,7 @@ export default function SplashScreen({ onComplete }) {
             className="mt-6 h-[2px] rounded-full bg-gradient-to-l from-orange-400 via-orange-500 to-orange-600"
             initial={{ width: 0 }}
             animate={{ width: 140 }}
-            transition={{ duration: 1, delay: 0.8 }}
+            transition={{ duration: 0.7, delay: 0.55 }}
           />
 
           {/* Indicador de scroll */}

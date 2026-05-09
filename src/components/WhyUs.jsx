@@ -12,10 +12,10 @@ export default function WhyUs() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           {/* Imagen izquierda */}
           <motion.div
-            initial={{ opacity: 0, x: -40 }}
+            initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
+            transition={{ duration: 0.5 }}
           >
             <div className="overflow-hidden rounded-3xl shadow-[0_35px_120px_-65px_rgba(15,23,42,0.55)] ring-1 ring-black/5">
               <img
@@ -29,10 +29,10 @@ export default function WhyUs() {
 
           {/* Diferenciadores derecha */}
           <motion.div
-            initial={{ opacity: 0, x: 40 }}
+            initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
+            transition={{ duration: 0.5 }}
           >
             <h2 className="mb-8 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
               {localeConfig.whyUs.titleStart}{" "}
@@ -41,15 +41,24 @@ export default function WhyUs() {
               </span>
             </h2>
 
-            <div className="space-y-5">
+            <motion.div
+              className="space-y-5"
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={{
+                hidden: {},
+                visible: { transition: { staggerChildren: 0.08 } },
+              }}
+            >
               {whyUsItems.map((item, i) => (
                 <motion.div
                   key={i}
                   className="flex items-start gap-4 text-start"
-                  initial={{ opacity: 0, y: 15 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: i * 0.1 }}
+                  variants={{
+                    hidden: { opacity: 0, y: 12 },
+                    visible: { opacity: 1, y: 0, transition: { duration: 0.35 } },
+                  }}
                 >
                   <div className="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-orange-500/10 ring-1 ring-orange-500/15">
                     <Check className="h-3.5 w-3.5 text-orange-600" />
@@ -59,7 +68,7 @@ export default function WhyUs() {
                   </p>
                 </motion.div>
               ))}
-            </div>
+            </motion.div>
           </motion.div>
         </div>
       </div>

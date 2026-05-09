@@ -43,7 +43,7 @@ export default function FloatingCTA({ onOpenContact }) {
 
       {/* Desktop: sticky banner bottom */}
       <motion.div
-        className="hidden md:block fixed bottom-0 left-0 right-0 z-40 border-t border-black/5 bg-white/85 backdrop-blur-xl shadow-[0_-22px_70px_-52px_rgba(15,23,42,0.35)]"
+        className="hidden md:block fixed bottom-0 left-0 right-0 z-40 border-t border-black/5 bg-white/95 backdrop-blur-md shadow-[0_-22px_70px_-52px_rgba(15,23,42,0.35)]"
         initial={{ y: 100 }}
         animate={{ y: 0 }}
         transition={{ delay: 2, duration: 0.5 }}

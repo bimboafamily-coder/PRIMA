@@ -9,10 +9,10 @@ function BeforeAfterPair({ pair, index }) {
   return (
     <motion.div
       className="space-y-3"
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      transition={{ duration: 0.5, delay: index * 0.08 }}
+      transition={{ duration: 0.35, delay: index * 0.05 }}
     >
       {pair.caption && (
         <p className="text-sm font-medium text-slate-500">{pair.caption}</p>
@@ -60,10 +60,10 @@ function ProjectSection({ project }) {
         {/* Info column */}
         <motion.div
           className="lg:col-span-2"
-          initial={{ opacity: 0, x: -20 }}
+          initial={{ opacity: 0, x: -12 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.4 }}
         >
           <span className="inline-block rounded-full bg-orange-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-orange-600 ring-1 ring-orange-200/60">
             {project.type}

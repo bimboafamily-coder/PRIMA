@@ -79,9 +79,9 @@ export default function Hero() {
           {/* Copy */}
           <motion.div
             className="order-2 min-w-0 text-start lg:order-2 lg:col-span-2"
-            initial={{ opacity: 0, y: 24 }}
+            initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.75, delay: 0.15 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
           >
             <h1 className="text-3xl font-extrabold leading-[1.12] tracking-tight text-slate-900 md:text-4xl lg:text-[2.65rem]">
               {headlineStart}
@@ -120,9 +120,9 @@ export default function Hero() {
           {/* Before/After Slider */}
           <motion.div
             className="order-1 min-w-0 lg:order-1 lg:col-span-4"
-            initial={{ opacity: 0, y: 28 }}
+            initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.28 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
           >
             <div
               ref={containerRef}
