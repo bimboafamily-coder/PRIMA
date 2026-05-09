@@ -97,9 +97,6 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-12 pt-8 border-t border-white/10 flex items-center justify-between">
-          <p className="text-white/30 text-xs">
-            {localeConfig.footer.copyright}
-          </p>
           <button
             type="button"
             onClick={() => navigate("/admin")}
@@ -107,6 +104,9 @@ export default function Footer() {
           >
             Admin
           </button>
+          <p className="text-white/30 text-xs">
+            {localeConfig.footer.copyright}
+          </p>
         </div>
       </div>
     </footer>

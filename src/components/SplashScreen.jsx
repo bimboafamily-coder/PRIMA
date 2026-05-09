@@ -39,7 +39,7 @@ export default function SplashScreen({ onComplete }) {
           className="fixed inset-0 z-[9999] flex flex-col items-center justify-center hero-backdrop"
           initial={{ y: 0 }}
           exit={{ y: "-100vh" }}
-          transition={{ duration: 0.8, ease: [0.65, 0, 0.35, 1] }}
+          transition={{ duration: 1.2, ease: [0.65, 0, 0.35, 1] }}
         >
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(251,146,60,0.1),transparent_55%)]" />
           {/* Nombre de marca */}
