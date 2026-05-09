@@ -112,6 +112,7 @@ export type FeatureFlags = {
 
 export type SiteConfig = NichePreset & {
   adminEmail: string;
+  adminEmails: string[];
   integrations: {
     leadWebhookUrl: string;
     analyticsId: string;
