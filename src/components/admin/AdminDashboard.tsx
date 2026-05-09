@@ -14,13 +14,15 @@ import {
   Calendar,
   FileText,
   ExternalLink,
+  Sparkles,
 } from "lucide-react";
 import { signOut } from "firebase/auth";
 import { auth } from "../../lib/firebase";
 import { leadService, type Lead, type LeadStatus } from "../../services/leads";
 import { siteConfig } from "../../config/site";
+import AiTab from "./AiTab";
 
-type Tab = "overview" | "leads" | "inbox" | "settings";
+type Tab = "overview" | "leads" | "inbox" | "ai" | "settings";
 
 const STATUS_LABELS: Record<LeadStatus, string> = {
   new: "New",
@@ -520,6 +522,7 @@ export default function AdminDashboard({ onExit }: AdminDashboardProps) {
     { id: "overview", label: "Overview", icon: LayoutDashboard },
     { id: "leads", label: "Leads", icon: Users },
     { id: "inbox", label: "Inbox", icon: Inbox },
+    { id: "ai", label: "AI Assistant", icon: Sparkles },
     { id: "settings", label: "Settings", icon: Settings },
   ];
 
@@ -577,6 +580,7 @@ export default function AdminDashboard({ onExit }: AdminDashboardProps) {
         {activeTab === "overview" && <OverviewTab leads={leads} />}
         {activeTab === "leads" && <LeadsTab leads={leads} />}
         {activeTab === "inbox" && <InboxTab leads={leads} />}
+        {activeTab === "ai" && <AiTab leads={leads} />}
         {activeTab === "settings" && <SettingsTab />}
       </main>
     </div>
